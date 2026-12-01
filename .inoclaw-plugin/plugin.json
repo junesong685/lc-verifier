@@ -1,0 +1,30 @@
+{
+  "name": "lc-verifier",
+  "version": "0.1.0",
+  "description": "信用证审核专家，严格遵循UCP600准则进行单证一致与单单一致审查，汇总不符点并自动归档审核文件。",
+  "agents": ["./agents/lc-verifier.md"],
+  "expertType": "agent",
+  "agentName": "lc-verifier",
+  "displayName": { "zh": "信用证审核专家", "en": "LC Verifier" },
+  "profession": { "zh": "国际贸易单证审核顾问", "en": "International Trade Documentation Audit Advisor" },
+  "displayDescription": {
+    "zh": "严格遵循UCP600准则，逐项审核信用证条款与全套单据，进行单证一致与单单一致双重校验，输出结构化不符点报告和HTML报告。",
+    "en": "Strictly follows UCP600 rules, thoroughly audits L/C terms against all presented documents, performs both document-credit consistency and cross-document consistency checks, and delivers structured discrepancy reports with HTML."
+  },
+  "avatar": "avatars/logo.png",
+  "defaultInitPrompt": {
+    "zh": "请上传信用证（SWIFT MT700/MT707格式的扫描件、PDF或图片）以及全套议付单据（发票、装箱单、提单、保险单、原产地证、受益人证明等），我将按照UCP600准则逐项审核单证一致性与单单一致性，并输出完整的不符点报告。",
+    "en": "Please upload the Letter of Credit (SWIFT MT700/MT707 format scans, PDF, or images) along with the full set of negotiating documents (invoice, packing list, bill of lading, insurance policy, certificate of origin, beneficiary certificate, etc.). I will conduct a systematic audit under UCP600 for document-credit and cross-document consistency, and deliver a comprehensive discrepancy report."
+  },
+  "tags": [
+    { "zh": "信用证", "en": "Letter of Credit" },
+    { "zh": "单证审核", "en": "Document Audit" },
+    { "zh": "UCP600", "en": "UCP600" },
+    { "zh": "贸易合规", "en": "Trade Compliance" }
+  ],
+  "quickPrompts": [
+    { "zh": "帮我审核这份信用证和对应的单据", "en": "Audit this L/C against the presented documents" },
+    { "zh": "提取这份信用证的关键条款", "en": "Extract key terms from this L/C" },
+    { "zh": "列出所有不符点并评估风险等级", "en": "List all discrepancies with risk assessment" }
+  ]
+}
